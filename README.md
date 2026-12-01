@@ -228,6 +228,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0091-decode-ways](https://github.com/khariharan2304-cmyk/projects/tree/main/0091-decode-ways/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/khariharan2304-cmyk/projects/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/khariharan2304-cmyk/projects/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0856-score-of-parentheses](https://github.com/khariharan2304-cmyk/projects/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/khariharan2304-cmyk/projects/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/khariharan2304-cmyk/projects/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -304,6 +305,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/khariharan2304-cmyk/projects/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/khariharan2304-cmyk/projects/tree/main/0075-sort-colors/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/khariharan2304-cmyk/projects/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/khariharan2304-cmyk/projects/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/khariharan2304-cmyk/projects/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/khariharan2304-cmyk/projects/tree/main/1340-jump-game-v/) | Hard |
@@ -518,6 +520,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/khariharan2304-cmyk/projects/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/khariharan2304-cmyk/projects/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/khariharan2304-cmyk/projects/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/khariharan2304-cmyk/projects/tree/main/0874-walking-robot-simulation/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/khariharan2304-cmyk/projects/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/khariharan2304-cmyk/projects/tree/main/1345-jump-game-iv/) | Hard |
@@ -551,6 +554,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [2833-furthest-point-from-origin](https://github.com/khariharan2304-cmyk/projects/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/khariharan2304-cmyk/projects/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/khariharan2304-cmyk/projects/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -612,6 +616,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/khariharan2304-cmyk/projects/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/khariharan2304-cmyk/projects/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/khariharan2304-cmyk/projects/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3691-maximum-total-subarray-value-ii](https://github.com/khariharan2304-cmyk/projects/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
@@ -699,4 +704,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/khariharan2304-cmyk/projects/tree/main/0337-house-robber-iii/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/khariharan2304-cmyk/projects/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 <!---LeetCode Topics End-->
