@@ -123,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0060-permutation-sequence](https://github.com/khariharan2304-cmyk/projects/tree/main/0060-permutation-sequence/) | Hard |
 | [0089-gray-code](https://github.com/khariharan2304-cmyk/projects/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khariharan2304-cmyk/projects/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0202-happy-number](https://github.com/khariharan2304-cmyk/projects/tree/main/0202-happy-number/) | Easy |
 | [0396-rotate-function](https://github.com/khariharan2304-cmyk/projects/tree/main/0396-rotate-function/) | Medium |
 | [0788-rotated-digits](https://github.com/khariharan2304-cmyk/projects/tree/main/0788-rotated-digits/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/khariharan2304-cmyk/projects/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
@@ -358,6 +359,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/khariharan2304-cmyk/projects/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/khariharan2304-cmyk/projects/tree/main/0086-partition-list/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/khariharan2304-cmyk/projects/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0202-happy-number](https://github.com/khariharan2304-cmyk/projects/tree/main/0202-happy-number/) | Easy |
 | [1861-rotating-the-box](https://github.com/khariharan2304-cmyk/projects/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/khariharan2304-cmyk/projects/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/khariharan2304-cmyk/projects/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
@@ -527,6 +529,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0041-first-missing-positive](https://github.com/khariharan2304-cmyk/projects/tree/main/0041-first-missing-positive/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/khariharan2304-cmyk/projects/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/khariharan2304-cmyk/projects/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0202-happy-number](https://github.com/khariharan2304-cmyk/projects/tree/main/0202-happy-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/khariharan2304-cmyk/projects/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/khariharan2304-cmyk/projects/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/khariharan2304-cmyk/projects/tree/main/0874-walking-robot-simulation/) | Medium |
@@ -722,4 +725,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/khariharan2304-cmyk/projects/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/khariharan2304-cmyk/projects/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
